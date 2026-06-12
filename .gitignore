@@ -1,39 +1,59 @@
-# Dependencies
-node_modules/
-vendor/
-
-# Build output
-dist/
-build/
-*.exe
-*.dll
-*.so
-*.dylib
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Environment
+# 环境变量
 .env
 .env.local
 .env.*.local
 
-# Logs
+# 依赖
+node_modules/
+.pnp
+.pnp.js
+
+# 构建产物
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# 日志
 *.log
-logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# Claude
-.claude/
+# 测试
+coverage/
+.nyc_output/
+*.lcov
 
-# Cache
+# 缓存
 .cache/
-__pycache__/
-*.pyc
+*.tsbuildinfo
+.eslintcache
+.parcel-cache/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# TypeScript
+*.tsbuildinfo
+
+# 临时文件
+tmp/
+temp/
+*.tmp
